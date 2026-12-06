@@ -23,6 +23,7 @@ It only touches the bedroll's "not on ice" check. The game still decides everyth
 ## Installation
 
 <details><summary>Instructions</summary>
+
 1. Download the latest release and extract it.
 2. Copy the `BedrollsOnIce` folder into your game's `Mods` folder (for example, `E:\SteamLibrary\steamapps\common\TheLongDark\Mods`), so it looks like this:
 
