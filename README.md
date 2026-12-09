@@ -17,7 +17,7 @@ It only touches the bedroll's "not on ice" check. The game still decides everyth
 
 ## Requirements
 
-- The Long Dark v2.60
+- The Long Dark (tested on v2.61)
 - MelonLoader 0.7.2
 
 ## Installation
