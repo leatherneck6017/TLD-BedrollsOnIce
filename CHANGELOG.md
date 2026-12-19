@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.0 - Unreleased
+## [1.0.0] - 18-Dec-26
 
 - First version of Bedrolls On Ice: you can place a bedroll on ice, including frozen lakes and the ice around your fishing holes.
 - Only the bedroll's ice check is lifted. Everything else that stops you placing it (walls, objects, steep or uneven ground, broken ice) works like vanilla.

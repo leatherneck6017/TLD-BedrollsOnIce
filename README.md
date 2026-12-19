@@ -3,6 +3,8 @@
 [![Total Downloads](https://img.shields.io/github/downloads/leatherneck6017/TLD-BedrollsOnIce/total.svg?label=total%20downloads)](https://github.com/leatherneck6017/TLD-BedrollsOnIce/releases)
 [![Latest Downloads](https://img.shields.io/github/downloads/leatherneck6017/TLD-BedrollsOnIce/latest/total.svg?label=latest%20downloads)](https://github.com/leatherneck6017/TLD-BedrollsOnIce/releases/latest)
 
+<img width="960" height="540" alt="Bedrolls On Ice" src="imgs/BedrollsOnIce-thumbnail.png" />
+
 In vanilla The Long Dark, the game won't let you put a bedroll down on ice. Bedrolls On Ice takes that rule away, so you can set one up on a frozen lake or right next to your ice fishing holes.
 
 It only touches the bedroll's "not on ice" check. The game still decides everything else about where a bedroll can go, and it's still just as cold out on the ice.
@@ -18,7 +20,7 @@ It only touches the bedroll's "not on ice" check. The game still decides everyth
 ## Requirements
 
 - The Long Dark (tested on v2.61)
-- MelonLoader 0.7.2
+- MelonLoader v0.7.2
 
 ## Installation
 
@@ -37,6 +39,7 @@ It only touches the bedroll's "not on ice" check. The game still decides everyth
 
    MelonLoader only loads a mod in a subfolder when `manifest.json` is next to the DLL, so keep both files together.
 3. Launch the game.
+
 </details>
 
 ## Pairs Well With Cozy Cushions
@@ -55,7 +58,13 @@ This mod is a great companion to [Cozy Cushions](https://github.com/Digitalzombi
 2. Update `TLDPath` in `src/BedrollsOnIce/BedrollsOnIce.csproj` to point to your The Long Dark installation directory (currently set to `E:\SteamLibrary\steamapps\common\TheLongDark`).
 3. Build the project so references from `$(TLDPath)\MelonLoader\net6\*.dll` and `$(TLDPath)\MelonLoader\Il2CppAssemblies\*.dll` resolve.
 4. On a successful build, `BuildActions.targets` copies `BedrollsOnIce.dll` and `manifest.json` into `Mods\BedrollsOnIce\` automatically.
+
 </details>
+
+## Credits
+
+- Hinterland Studio for creating this amazing game
+- The TLD Modding Discord for feedback and guidance
 
 ## Issues
 
@@ -63,7 +72,7 @@ If you encounter any, please report them on the [GitHub Issues](https://github.c
 
 ## AI Disclaimer
 
-AI tools were consulted during the development of this mod as part of my learning process for exploring The Long Dark's IL2CPP APIs and troubleshooting. All code was tested and verified in-game.
+AI tools were used during development for research and troubleshooting. All code was reviewed and tested in-game.
 
 ## License
 
