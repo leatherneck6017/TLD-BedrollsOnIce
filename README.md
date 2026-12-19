@@ -42,9 +42,10 @@ It only touches the bedroll's "not on ice" check. The game still decides everyth
 
 </details>
 
-## Pairs Well With Cozy Cushions
+## Pairs Well With
 
-This mod is a great companion to [Cozy Cushions](https://github.com/DigitalzombieTLD/CozyCushions), which lets you sit on a bedroll for a warmth bonus. Put a bedroll down next to your fire and your tip-ups out on the ice, and sit on it to stay warm while you wait on a bite.
+- [Cozy Cushions](https://github.com/DigitalzombieTLD/CozyCushions): lets you sit on a bedroll for a warmth bonus, so you can set a bedroll down next to your fire and tip-ups out on the ice and stay warm while you wait on a bite.
+- [Warm Fishing Holes](https://github.com/leatherneck6017/TLD-WarmFishingHoles): keeps nearby ice fishing holes from freezing over while your fire is burning, rounding out the full fireside ice-fishing camp.
 
 ## Good to know
 
